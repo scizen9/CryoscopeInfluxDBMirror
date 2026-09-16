@@ -13,3 +13,4 @@ BUCKETS: # Names of buckets to be mirrored. Make sure both the remote and local 
 - LabJack_Temperature
 - Lihan_Cryocooler
 - PfeifferVacuum
+- Cryoscope_Manager
