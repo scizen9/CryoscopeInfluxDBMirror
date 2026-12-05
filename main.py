@@ -124,9 +124,9 @@ def logger(log_writer: WriteApi, settings: dict, level: str, message: str):
 
                 """
 
-    if not isinstance(level, str) or isinstance(message, str):
+    if not isinstance(level, str) or not isinstance(message, str):
         level = str(level)
-        message = str(level)
+        message = str(message)
 
     pnt = Point("Logs").tag("LOG_LEVEL", level).field("Message", message).time(
         time=datetime.now(tz=timezone.utc))
